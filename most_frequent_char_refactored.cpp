@@ -16,7 +16,7 @@ int main() {
     // Stores the character with the highest frequency found so far.
     char mostFrequentChar {};
 
-    for( char currentChar : textInput ) {
+    for(char currentChar : textInput) {
         // Not checking control characters because it wasn't asked for
         if( currentChar == ' ' )
             continue;
@@ -25,13 +25,13 @@ int main() {
         const int currentFrequency = ++frequency[static_cast<unsigned char>(currentChar)];
 
         // Check whether the current character is now the most frequent one.
-        if( currentFrequency > maxFrequency ) {
+        if(currentFrequency > maxFrequency) {
             maxFrequency = currentFrequency;
             mostFrequentChar = currentChar;
         }
     }
 
-    if( maxFrequency > 0 )
+    if(maxFrequency > 0)
         cout << "Most frequent: " << mostFrequentChar << " (" << maxFrequency << " times)" << endl;
     else
         cout << "The text is empty" << endl;
